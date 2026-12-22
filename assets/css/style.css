@@ -345,3 +345,83 @@ a {
   line-height: 1.4;
 }
 
+
+.archive-list {
+  margin-top: 25px;
+  max-width: 650px;
+}
+
+.archive-year,
+.archive-month {
+  margin-bottom: 10px;
+}
+
+.archive-year > summary,
+.archive-month > summary {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  cursor: pointer;
+  list-style: none;
+  padding: 10px 12px;
+  border: 1px solid #EAEAEA;
+  border-radius: 4px;
+  color: #555555;
+}
+
+.archive-year > summary::-webkit-details-marker,
+.archive-month > summary::-webkit-details-marker {
+  display: none;
+}
+
+.archive-year > summary {
+  background: #F7F7F7;
+  font-size: 15px;
+}
+
+.archive-month > summary {
+  background: #FFFFFF;
+  font-size: 13px;
+}
+
+.archive-folder {
+  font-size: 16px;
+}
+
+.archive-count {
+  margin-left: auto;
+  color: #999999;
+  font-size: 11px;
+  font-weight: normal;
+}
+
+.archive-months {
+  margin: 8px 0 12px 25px;
+  padding-left: 12px;
+  border-left: 2px solid #EEEEEE;
+}
+
+.archive-month ul {
+  margin: 5px 0 12px 30px;
+  padding-left: 18px;
+}
+
+.archive-month li {
+  padding: 5px 0;
+  color: #888888;
+}
+
+.archive-month a {
+  color: #895B32;
+  text-decoration: none;
+}
+
+.archive-month a:hover {
+  color: #F9A23B;
+  text-decoration: underline;
+}
+
+.archive-year > summary:hover,
+.archive-month > summary:hover {
+  border-color: #F9A23B;
+}
