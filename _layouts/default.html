@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>
+    {% if page.title %}
+      {{ page.title }} | {{ site.title }}
+    {% else %}
+      {{ site.title }}
+    {% endif %}
+  </title>
+  <meta name="description" content="{{ site.description }}">
+  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+</head>
+
+<body>
+
+  <header class="top-header">
+    <a class="brand" href="{{ '/' | relative_url }}">
+      <span class="brand-icon">VTH</span>
+      <span class="brand-name">The Underworld</span>
+    </a>
+
+    <div class="header-user">
+      <span>Alicia</span>
+
+      <details class="notifications">
+        <summary aria-label="Notifications">♧</summary>
+        <div class="notification-popup">
+          <strong>You're all caught up!</strong>
+          <p>No notifications. Enjoy the silence. 😌</p>
+        </div>
+      </details>
+
+      <img
+        class="avatar"
+        src="{{ '/assets/img/avatar.jpg' | relative_url }}"
+        alt="Alicia"
+      >
+    </div>
+  </header>
+
+  <nav class="category-header">
+    <a class="my-stuff" href="{{ '/' | relative_url }}">My Stuff</a>
+
+    <div class="category-links">
+      <a href="{{ '/dev/' | relative_url }}">DEV</a>
+      <a href="{{ '/stack/' | relative_url }}">STACK</a>
+      <a href="{{ '/security/' | relative_url }}">SECURITY</a>
+      <a href="{{ '/kb/' | relative_url }}">KB</a>
+      <a href="{{ '/troubleshooting/' | relative_url }}">TROUBLESHOOTING</a>
+      <a href="{{ '/bdr/' | relative_url }}">BDR</a>
+      <a href="{{ '/vault/' | relative_url }}">VAULT</a>
+      <a class="settings-link" href="{{ '/about/' | relative_url }}" aria-label="About this site">⚙</a>
+    </div>
+  </nav>
+
+  <div class="page-layout">
+
+    <aside class="sidebar">
+      <a class="new-post"
+         href="https://github.com/vhtforge/blogspot/discussions"
+         target="_blank"
+         rel="noopener noreferrer">
+        New Post
+      </a>
+
+      <nav class="main-menu">
+        <a href="{{ '/' | relative_url }}">⌂ <span>Home</span></a>
+        <a href="{{ '/posts/' | relative_url }}">▤ <span>Posts</span></a>
+        <a href="{{ '/categories/' | relative_url }}">▱ <span>Categories</span></a>
+        <a href="{{ '/archives/' | relative_url }}">▦ <span>Archives</span></a>
+        <a href="{{ '/tags/' | relative_url }}">◇ <span>Tags</span></a>
+        <a href="{{ '/about/' | relative_url }}">♙ <span>About Me</span></a>
+        <a href="{{ '/links/' | relative_url }}">↗ <span>Links</span></a>
+      </nav>
+    </aside>
+
+    <main class="main-content">
+      {{ content }}
+    </main>
+
+  </div>
+
+</body>
+</html>
