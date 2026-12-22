@@ -4,25 +4,46 @@ title: Tags
 permalink: /tags/
 ---
 
-# Tags
+<h1>Tags</h1>
 
-Explore the archive by tags.
+<p>Explore the archive by tags.</p>
 
 {% assign all_posts = site.pages | where: "layout", "post" %}
 {% assign all_tags = all_posts | map: "tags" | join: "," | split: "," | uniq | sort %}
 
-{% for tag in all_tags %}
-  {% assign tagged_posts = all_posts | where_exp: "post", "post.tags contains tag" %}
+{% assign total_tags = all_tags.size %}
 
-  <section class="tag-section">
-    <h2>#{{ tag }}</h2>
+<div class="tag-overview">
+  <strong>Browse all tags</strong>
+  <span>{{ total_tags }} tags</span>
+</div>
 
-    <ul>
-      {% for post in tagged_posts %}
-        <li>
-          <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
-        </li>
-      {% endfor %}
-    </ul>
-  </section>
-{% endfor %}
+<div class="tag-cloud">
+  {% for tag in all_tags %}
+    {% assign tag_count = 0 %}
+    {% for post in all_posts %}
+      {% if post.tags contains tag %}
+        {% assign tag_count = tag_count | plus: 1 %}
+      {% endif %}
+    {% endfor %}
+
+    <details class="tag-group">
+      <summary>
+        <span>#{{ tag }}</span>
+        <small>{{ tag_count }}</small>
+      </summary>
+
+      <div class="tag-posts">
+        <ul>
+          {% for post in all_posts %}
+            {% if post.tags contains tag %}
+              <li>
+                <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+              </li>
+            {% endif %}
+          {% endfor %}
+        </ul>
+      </div>
+    </details>
+  {% endfor %}
+</div>
