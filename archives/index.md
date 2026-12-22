@@ -1,12 +1,13 @@
+
 ---
 layout: default
 title: Archives
 permalink: /archives/
 ---
 
-# Archives
+<h1>Archives</h1>
 
-Browse posts by year and month.
+<p>Browse posts by year and month.</p>
 
 {% assign all_posts = site.pages | where: "layout", "post" | sort: "date" | reverse %}
 {% assign current_year = "" %}
@@ -15,9 +16,20 @@ Browse posts by year and month.
   {% assign post_year = post.date | date: "%Y" %}
 
   {% if post_year != current_year %}
+    {% unless forloop.first %}
+      </ul>
+    {% endunless %}
+    <h2>{{ post_year }}</h2>
+    <ul>
     {% assign current_year = post_year %}
-    ## {{ current_year }}
   {% endif %}
 
-  - [{{ post.title }}]({{ post.url | relative_url }}) — {{ post.date | date: "%B" }}
+  <li>
+    <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+    — {{ post.date | date: "%B" }}
+  </li>
 {% endfor %}
+
+{% if all_posts.size > 0 %}
+  </ul>
+{% endif %}
