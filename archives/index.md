@@ -16,11 +16,8 @@ Browse posts by year and month.
 
   {% if post_year != current_year %}
     {% assign current_year = post_year %}
-    <h2>{{ current_year }}</h2>
+    ## {{ current_year }}
   {% endif %}
 
-  <p>
-    <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
-    <span> — {{ post.date | date: "%B" }}</span>
-  </p>
+  - [{{ post.title }}]({{ post.url | relative_url }}) — {{ post.date | date: "%B" }}
 {% endfor %}
