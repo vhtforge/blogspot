@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "The Underworld — Feature Test"
+title: "Feature Test"
 date: 2001-07-17
 author: Admin
 category: DEV
