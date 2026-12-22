@@ -425,3 +425,101 @@ a {
 .archive-month > summary:hover {
   border-color: #F9A23B;
 }
+
+/*TAGs DESIGN*/
+
+.tag-overview {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 650px;
+  margin: 28px 0 14px;
+  color: #555555;
+  font-size: 13px;
+}
+
+.tag-overview span {
+  color: #999999;
+  font-size: 11px;
+}
+
+.tag-cloud {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 10px;
+  max-width: 650px;
+}
+
+.tag-group {
+  margin: 0;
+}
+
+.tag-group > summary {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 12px;
+  border: 1px solid #F5DFC5;
+  border-radius: 999px;
+  background: #FFF0DD;
+  color: #895B32;
+  cursor: pointer;
+  list-style: none;
+  font-size: 12px;
+}
+
+.tag-group > summary::-webkit-details-marker {
+  display: none;
+}
+
+.tag-group > summary small {
+  color: #A77B50;
+  font-size: 10px;
+}
+
+.tag-group[open] {
+  flex-basis: 100%;
+  margin: 5px 0 12px;
+}
+
+.tag-group[open] > summary {
+  width: fit-content;
+  background: #F9A23B;
+  border-color: #F9A23B;
+  color: white;
+}
+
+.tag-group[open] > summary small {
+  color: white;
+}
+
+.tag-posts {
+  margin: 10px 0 0 12px;
+  padding: 4px 14px;
+  border-left: 2px solid #EEEEEE;
+}
+
+.tag-posts ul {
+  margin: 0;
+  padding-left: 17px;
+}
+
+.tag-posts li {
+  padding: 6px 0;
+}
+
+.tag-posts a {
+  color: #895B32;
+  text-decoration: none;
+}
+
+.tag-posts a:hover {
+  color: #F9A23B;
+  text-decoration: underline;
+}
+
+
+
+
+
