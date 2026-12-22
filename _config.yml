@@ -1,0 +1,19 @@
+
+title: "The Underworld"
+description: "A personal archive of technology, discoveries and things worth keeping."
+author: "Alicia"
+
+url: "https://vhtforge.github.io"
+baseurl: "/blogspot"
+
+markdown: kramdown
+highlighter: rouge
+permalink: pretty
+
+timezone: America/Matamoros
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
