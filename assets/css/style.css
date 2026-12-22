@@ -325,3 +325,23 @@ a {
   }
 
 }
+
+
+.post-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin-top: 22px;
+}
+
+.post-tags span {
+  display: inline-block;
+  padding: 5px 11px;
+  background: #FFF0DD;
+  color: #895B32;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 500;
+  line-height: 1.4;
+}
+
