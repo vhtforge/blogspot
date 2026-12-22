@@ -1,0 +1,107 @@
+---
+layout: post
+title: "The Underworld — Feature Test"
+date: 2001-07-17
+author: Admin
+category: DEV
+permalink: /dev/feature-test/
+tags:
+  - test
+  - markdown
+  - github
+---
+
+# Welcome to the test post!
+
+This is a test publication for **The Underworld**.
+
+The purpose of this post is to verify that all supported content elements render correctly.
+
+*Collect. Document. Preserve.*
+
+---
+
+## 1. Text formatting
+
+This paragraph tests **bold text**, *italic text*, and `inline code`.
+
+You can also combine **bold and *italic* formatting**.
+
+> This is a blockquote. It can be used for notes, important information or quotations.
+
+---
+
+## 2. Lists
+
+### Unordered list
+
+- First item
+- Second item
+- Third item
+
+### Ordered list
+
+1. Open the repository.
+2. Find the publication folder.
+3. Edit the Markdown file.
+
+---
+
+## 3. Tables
+
+| Feature | Status | Notes |
+|---|---|---|
+| Markdown | Working | Basic formatting |
+| Code blocks | Tested | Syntax highlighting |
+| Images | Tested | Alt text and caption |
+| Downloads | Tested | Sample file |
+
+---
+
+## 4. Code snippets
+
+Example JavaScript code:
+
+```javascript
+function greet(name) {
+  return `Hello, ${name}!`;
+}
+
+console.log(greet("Alicia"));
+```
+
+Inline code example: `console.log("Hello World");`
+
+---
+
+## 5. Images
+
+![A sample image for testing The Underworld](images/test-image.jpg)
+
+*Figure 1. Sample image used to test image rendering and captions.*
+
+---
+
+## 6. External links
+
+Visit the [GitHub documentation](https://docs.github.com/).
+
+This link should open the external documentation correctly.
+
+---
+
+## 7. Downloadable files
+
+You can download the sample file below:
+
+[Download sample.txt](downloads/sample.txt)
+
+---
+
+## 8. Final notes
+
+If everything looks correct, this publication confirms that the main Markdown elements are working.
+
+**End of test publication.**
+
+*Posted from The Underworld.*
