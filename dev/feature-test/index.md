@@ -74,11 +74,19 @@ Inline code example: `console.log("Hello World");`
 
 ---
 
+
 ## 5. Images
 
-![A sample image for testing The Underworld](images/test-image.jpg)
+<figure>
+  <img
+    src="{{ '/dev/feature-test/images/test-image.jpg' | relative_url }}"
+    alt="A sample image for testing The Underworld"
+  >
+  <figcaption>
+    Figure 1. Sample image used to test image rendering and captions.
+  </figcaption>
+</figure>
 
-*Figure 1. Sample image used to test image rendering and captions.*
 
 ---
 
