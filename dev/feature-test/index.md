@@ -102,7 +102,7 @@ This link should open the external documentation correctly.
 
 You can download the sample file below:
 
-[Download sample.txt](downloads/sample.txt)
+[View sample.txt](downloads/sample.txt)
 
 ---
 
