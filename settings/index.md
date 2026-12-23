@@ -27,7 +27,7 @@ permalink: /settings/
     <p>Visitas: <span id="contador-visitas">Cargando...</span></p>
 
 <script type="module">
-  import { registrarVisita } from 'https://visitas.vhtforgeworkers.dev';
+  import { registrarVisita } from 'https://visitas.vhtforge.workers.dev';
 
   registrarVisita().then(data => {
     if (data && data.views !== undefined) {
