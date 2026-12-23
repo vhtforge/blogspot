@@ -4,7 +4,7 @@ description: "A personal archive of technology, discoveries and things worth kee
 author: "Alicia"
 
 url: "https://vhtforge.github.io"
-baseurl: "/blogspot"
+baseurl: "/blogspot.me"
 
 markdown: kramdown
 highlighter: rouge
