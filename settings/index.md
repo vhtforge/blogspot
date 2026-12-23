@@ -24,18 +24,7 @@ permalink: /settings/
     <small>A little piece of the internet, visited from everywhere.</small>
 
     <!-- Cloudflare Web Analytics -->
-    <p>Visitas: <span id="contador-visitas">Cargando...</span></p>
-
-<script type="module">
-  import { registrarVisita } from 'https://visitas.vhtforge.workers.dev/counter.js';
-
-  registrarVisita().then(data => {
-    if (data && data.views !== undefined) {
-      document.getElementById('contador-visitas').textContent = data.views;
-    }
-  });
-</script>
-
+      <p>Visitas: <span id="contador-visitas">Cargando...</span></p>
     <!-- End Cloudflare Web Analytics -->
     
   </section>
