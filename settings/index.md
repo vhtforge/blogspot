@@ -27,6 +27,12 @@ permalink: /settings/
     <script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "3d5ebe50709147ce94f22bbba5bd0e6d"}'></script>
     <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "3d5ebe50709147ce94f22bbba5bd0e6d"}'></script>
 
+    <script type="module">
+      import { registrarVisita } from 'https://jsdelivr.net';
+      registrarVisita().then(data => {
+      console.log("Visitas de esta página:", data.views);
+      });
+    </script>
     <!-- End Cloudflare Web Analytics -->
     
   </section>
