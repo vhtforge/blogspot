@@ -24,13 +24,15 @@ permalink: /settings/
     <small>A little piece of the internet, visited from everywhere.</small>
 
     <!-- Cloudflare Web Analytics -->
-    <script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "3d5ebe50709147ce94f22bbba5bd0e6d"}'></script>
-    <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "3d5ebe50709147ce94f22bbba5bd0e6d"}'></script>
-
+    <!-- 1. El lugar visible donde aparecerá el número -->
+    <p>Visitas: <span id="contador-visitas">Cargando...</span></p>
+    <!-- 2. El script que conecta con tu paquete de GitHub -->
     <script type="module">
       import { registrarVisita } from 'https://jsdelivr.net';
       registrarVisita().then(data => {
-      console.log("Visitas de esta página:", data.views);
+        if (data && data.views !== undefined) {
+          document.getElementById('contador-visitas').textContent = data.views;
+        }
       });
     </script>
     <!-- End Cloudflare Web Analytics -->
