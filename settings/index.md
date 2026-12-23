@@ -19,7 +19,7 @@ permalink: /settings/
       <span>◉</span>
       <h2>Visitor Counter</h2>
     </div>
-    <div class="counter-number" id="visitor-count">—</div>
+    <div class="counter-number" id="visitor-count">—+</div>
     <p>Total visits across my websites.</p>
     <small>A little piece of the internet, visited from everywhere.</small>
 
