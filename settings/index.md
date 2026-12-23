@@ -24,17 +24,18 @@ permalink: /settings/
     <small>A little piece of the internet, visited from everywhere.</small>
 
     <!-- Cloudflare Web Analytics -->
-    <!-- 1. El lugar visible donde aparecerá el número -->
     <p>Visitas: <span id="contador-visitas">Cargando...</span></p>
-    <!-- 2. El script que conecta con tu paquete de GitHub -->
-    <script type="module">
-      import { registrarVisita } from 'https://jsdelivr.net/gh/vhtforge/toolbox@main/packages/visit-counter/index.js';
-      registrarVisita().then(data => {
-        if (data && data.views !== undefined) {
-          document.getElementById('contador-visitas').textContent = data.views;
-        }
-      });
-    </script>
+
+<script type="module">
+  import { registrarVisita } from 'https://visitas.vhtforgeworkers.dev';
+
+  registrarVisita().then(data => {
+    if (data && data.views !== undefined) {
+      document.getElementById('contador-visitas').textContent = data.views;
+    }
+  });
+</script>
+
     <!-- End Cloudflare Web Analytics -->
     
   </section>
