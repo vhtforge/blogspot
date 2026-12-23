@@ -67,7 +67,7 @@ permalink: /settings/
         <dt>Archives</dt>
         <dd>Organized by publication date</dd>
         <dt>Comments</dt>
-        <dd>Disabled</dd>
+        <dd>Via GitHub Discussions: The Coven Lounge</dd>
       </dl>
     </section>
 
