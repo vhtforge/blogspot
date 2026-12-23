@@ -89,29 +89,30 @@
   
   <!-- Cloudflare KV: Global visitor tracking -->
   <script>
-  document.addEventListener("DOMContentLoaded", () => {
-    // Usamos el mismo parámetro ?site=vhtforge (o el nombre que ya tienes en KV) para conservar tus 7 visitas
-    const urlWorker = "https://visitas.vhtforge.workers.dev/counter.js";
-    const claveSesion = "visita_registrada_vhtforge";
+    document.addEventListener("DOMContentLoaded", () => {
+      // 1. Apuntamos directamente a tu Worker con un nombre fijo para todo el blog
+      const urlWorker = "https://workers.dev";
+      const claveSesion = "visita_registrada_vhtforge";
 
-    // Si ya entró en esta pestaña, solo consulta (GET); si es nuevo, suma 1 (POST)
-    const metodo = sessionStorage.getItem(claveSesion) ? "GET" : "POST";
+      // 2. Evitamos sumar al recargar (F5): si ya entró en esta pestaña usa GET, si es nuevo usa POST
+      const metodo = sessionStorage.getItem(claveSesion) ? "GET" : "POST";
 
-    fetch(urlWorker, { method: metodo })
-      .then(res => res.json())
-      .then(data => {
-        if (metodo === "POST") {
-          sessionStorage.setItem(claveSesion, "true");
-        }
-        // Solo actualiza el texto si el visitante está viendo la página de Settings
-        const contadorEl = document.getElementById("contador-visitas"); // <-- Ajusta este ID al de tu HTML
-        if (contadorEl) {
-          contadorEl.innerText = data.views;
-        }
-      })
-      .catch(err => console.error("Error en contador:", err));
-  });
-</script>
+      fetch(urlWorker, { method: metodo })
+        .then(res => res.json())
+        .then(data => {
+          if (metodo === "POST") {
+            sessionStorage.setItem(claveSesion, "true");
+          }
+          // 3. Si el usuario está en la página de Settings, mostramos el total
+          const contadorEl = document.getElementById("contador-visitas");
+          if (contadorEl) {
+            contadorEl.innerText = data.views;
+          }
+        })
+        .catch(err => console.error("Error en contador:", err));
+    });
+  </script>
+
 
 
 
