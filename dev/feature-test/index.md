@@ -98,11 +98,24 @@ This link should open the external documentation correctly.
 
 ---
 
+
 ## 7. Downloadable files
 
-You can download the sample file below:
+You can view the sample file below:
 
-[View sample.txt](downloads/sample.txt)
+<a href="{{ '/dev/feature-test/downloads/sample.txt' | relative_url }}"
+   target="_blank"
+   rel="noopener noreferrer">
+  View sample.txt
+</a>
+
+You can download the PDF template below:
+
+<a href="{{ '/dev/feature-test/downloads/resume-template-mint.pdf' | relative_url }}"
+   download="resume-template-mint.pdf">
+  Download resume-template-mint.pdf
+</a>
+
 
 ---
 
