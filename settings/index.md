@@ -31,7 +31,7 @@ permalink: /settings/
   <div class="settings-grid">
 
     <section class="settings-card">
-      <h2>◎ Site Information</h2>
+      <h2>ⓘℹ◎ Site Information</h2>
       <dl>
         <dt>Name</dt>
         <dd>The Underworld</dd>
