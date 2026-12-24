@@ -79,7 +79,7 @@ permalink: /settings/
   </div>
 
   <div class="settings-footer">
-    The Underworld · Technical Information
+    VHTForge · Technical Information
   </div>
 
 </div>
