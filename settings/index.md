@@ -19,14 +19,13 @@ permalink: /settings/
       <span>◉</span>
       <h2>Visitor Counter</h2>
     </div>
-    <div class="counter-number" id="visitor-count">—</div>
+    <div class="counter-number" id="visitor-count">
+      <!-- Cloudflare Web Analytics -->
+      <p><span id="contador-visitas">Cargando...</span></p>
+      <!-- End Cloudflare Web Analytics -->
+    </div>
     <p>Total visits across my websites.</p>
     <small>A little piece of the internet, visited from everywhere.</small>
-
-    <!-- Cloudflare Web Analytics -->
-      <p>Visitas: <span id="contador-visitas">Cargando...</span></p>
-    <!-- End Cloudflare Web Analytics -->
-    
   </section>
 
   <div class="settings-grid">
