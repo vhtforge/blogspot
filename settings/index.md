@@ -71,7 +71,7 @@ permalink: /settings/
     </section>
 
     <section class="settings-card">
-      <h2>♧ Privacy</h2>
+      <h2>⛨ Privacy</h2>
       <p>This is a public, static website. No user accounts or login are required.</p>
       <p class="settings-note">Visitor statistics will be displayed here once the counter is configured.</p>
     </section>
