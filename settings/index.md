@@ -104,7 +104,7 @@ permalink: /settings/
         nombre: "vhtforge-fotolog", 
         url: "https://visitas.vhtforge.workers.dev/?site=vhtforge-cv",
         idElemento: "contador-vhtforge-cv"
-      ,
+      },
       { 
         nombre: "vhtforge-fotolog", 
         url: "https://visitas.vhtforge.workers.dev/?site=vhtforge-fotolog",
