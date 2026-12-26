@@ -73,7 +73,7 @@ permalink: /settings/
     <section class="settings-card">
       <h2>⛨ Privacy</h2>
       <p>This is a public, static website. No user accounts or login are required.</p>
-      <p class="settings-note">Visitor statistics will be displayed here once the counter is configured.</p>
+      <p class="settings-note">ϰ VISITOR STATICS:</p>
       <p>CV: <span id="contador-vhtforge-cv">Cargando...</span></p>
       <p>Fotolog: <span id="contador-vhtforge-fotolog">Cargando...</span></p>
       <p>Blogspot: <span id="contador-vhtforge-blogspot">Cargando...</span></p>
