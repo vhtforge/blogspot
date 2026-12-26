@@ -693,6 +693,87 @@ a {
 }
 
 
+/* ==============================
+       POSTS LIST
+============================== */
+
+/* Posts list */
+
+.post-list-item {
+  padding: 18px 0;
+  border-bottom: 1px solid #EEEEEE;
+}
+
+.post-list-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 15px;
+}
+
+.post-list-heading h2 {
+  margin: 0;
+  font-size: 17px;
+  font-weight: 600;
+}
+
+.post-list-heading h2 a {
+  color: #333333;
+  text-decoration: none;
+}
+
+.post-list-heading h2 a:hover {
+  color: #F9A23B;
+}
+
+.post-list-heading time {
+  color: #999999;
+  font-size: 11px;
+  white-space: nowrap;
+}
+
+.post-list-item p {
+  margin: 7px 0;
+  color: #888888;
+  font-size: 12px;
+}
+
+.post-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin-top: 8px;
+}
+
+.load-more-container {
+  margin: 25px 0;
+  text-align: center;
+}
+
+.load-more-posts {
+  padding: 9px 18px;
+  border: 1px solid #F5DFC5;
+  border-radius: 20px;
+  background: #FFF0DD;
+  color: #895B32;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.load-more-posts:hover {
+  background: #F9A23B;
+  border-color: #F9A23B;
+  color: white;
+}
+
+@media (max-width: 420px) {
+  .post-list-heading {
+    flex-direction: column;
+    gap: 4px;
+  }
+}
+
+
 
 
 /* ==============================
