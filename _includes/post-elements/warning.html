@@ -1,0 +1,13 @@
+<div class="post-warning">
+  <div class="post-warning-title">
+    {% if include.title %}
+      <strong>{{ include.title }}</strong>
+    {% else %}
+      <strong>Warning</strong>
+    {% endif %}
+  </div>
+
+  <div class="post-warning-content">
+    {{ include.text | markdownify }}
+  </div>
+</div>
