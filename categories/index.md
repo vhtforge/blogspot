@@ -4,14 +4,38 @@ title: Categories
 permalink: /categories/
 ---
 
-# Categories
+<h1>Categories</h1>
 
-Browse the archive by topic.
+<p>Browse publications by category.</p>
 
-- [DEV]({{ '/dev/' | relative_url }}) — Code, scripts and programming.
-- [STACK]({{ '/stack/' | relative_url }}) — Apps, software and devices.
-- [SECURITY]({{ '/security/' | relative_url }}) — Security and privacy.
-- [KB]({{ '/kb/' | relative_url }}) — Knowledge base and technical notes.
-- [TROUBLESHOOTING]({{ '/troubleshooting/' | relative_url }}) — Errors and solutions.
-- [BDR]({{ '/bdr/' | relative_url }}) — Backup and disaster recovery.
-- [VAULT]({{ '/vault/' | relative_url }}) — Resources and useful tools.
+{% assign all_posts = site.pages | where: "layout", "post" %}
+{% assign categories = all_posts | group_by_exp: "post", "post.category" | sort: "name" %}
+
+{% assign total_categories = categories.size %}
+
+<div class="tag-overview">
+  <strong>Browse all categories</strong>
+  <span>{{ total_categories }} categories</span>
+</div>
+
+<div class="tag-cloud">
+  {% for category in categories %}
+    <details class="tag-group">
+      <summary>
+        <span>{{ category.name }}</span>
+        <small>{{ category.items.size }}</small>
+      </summary>
+
+      <div class="tag-posts">
+        <ul>
+          {% assign category_posts = category.items | sort: "date" | reverse %}
+          {% for post in category_posts %}
+            <li>
+              <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+            </li>
+          {% endfor %}
+        </ul>
+      </div>
+    </details>
+  {% endfor %}
+</div>
