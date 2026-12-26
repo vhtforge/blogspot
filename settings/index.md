@@ -21,7 +21,7 @@ permalink: /settings/
     </div>
     <div class="counter-number" id="visitor-count">
       <!-- Cloudflare Web Analytics -->
-      <p><span id="contador-visitas">Cargando...</span></p>
+      <p><span id="contador-vhtforge">Cargando...</span></p>
       <!-- End Cloudflare Web Analytics -->
     </div>
     <p>Total visits across my websites.</p>
@@ -74,6 +74,11 @@ permalink: /settings/
       <h2>⛨ Privacy</h2>
       <p>This is a public, static website. No user accounts or login are required.</p>
       <p class="settings-note">Visitor statistics will be displayed here once the counter is configured.</p>
+      <p>CV: <span id="contador-vhtforge-cv">Cargando...</span></p>
+      <p>Fotolog: <span id="contador-vhtforge-fotolog">Cargando...</span></p>
+      <p>Blogspot: <span id="contador-vhtforge-blogspot">Cargando...</span></p>
+      <p>Portfolio<span id="contador-vhtforge-portfolio">Cargando...</span></p>
+      <p>Digital Vault: <span id="contador-vhtforge-dv">Cargando...</span></p>
     </section>
 
   </div>
@@ -98,7 +103,7 @@ permalink: /settings/
       { 
         nombre: "vhtforge-fotolog", 
         url: "https://visitas.vhtforge.workers.dev/?site=vhtforge-cv",
-        idElemento: "contador-vhtforge-fotolog"
+        idElemento: "contador-vhtforge-cv"
       ,
       { 
         nombre: "vhtforge-fotolog", 
@@ -108,12 +113,17 @@ permalink: /settings/
       { 
         nombre: "vhtforge-fotolog", 
         url: "https://visitas.vhtforge.workers.dev/?site=vhtforge-blogspot",
-        idElemento: "contador-vhtforge-fotolog"
+        idElemento: "contador-vhtforge-blogspot"
       },
       { 
         nombre: "vhtforge-fotolog", 
         url: "https://visitas.vhtforge.workers.dev/?site=vhtforge-portfolio",
-        idElemento: "contador-vhtforge-fotolog"
+        idElemento: "contador-vhtforge-portfolio"
+      },
+      { 
+        nombre: "vhtforge-fotolog", 
+        url: "https://visitas.vhtforge.workers.dev/?site=vhtforge-dv",
+        idElemento: "contador-vhtforge-dv"
       }
     ];
 
