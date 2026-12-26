@@ -2,8 +2,8 @@
 layout: default
 title: TROUBLESHOOTING
 permalink: /troubleshooting/
-subtitle: Errors, FAQs and solutions.
-description: A collection of known issues, diagnostic notes and fixes for common technical problems.
+subtitle: "Errors, FAQs and solutions."
+description: "A collection of known issues, diagnostic notes and fixes for common technical problems."
 ---
 
 <h1>{{ page.title }}</h1>
