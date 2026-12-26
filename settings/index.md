@@ -73,7 +73,7 @@ permalink: /settings/
     <section class="settings-card">
       <h2>⛨ Privacy</h2>
       <p>This is a public, static website. No user accounts or login are required.</p>
-      <p class="settings-note">VISITOR STATICS:</p>
+      <p class="settings-note">VISITOR STATISTICS:</p>
       <p>
         Blogspot:  <strong><span id="contador-vhtforge-blogspot">Cargando...</span></strong><br>
         CV:  <strong><span id="contador-vhtforge-cv">Cargando...</span></strong><br>      
@@ -114,7 +114,7 @@ permalink: /settings/
         idElemento: "contador-vhtforge-fotolog"
       },
       { 
-        nombre: "vhtforge-fotolog", 
+        nombre: "vhtforge-blogspot", 
         url: "https://visitas.vhtforge.workers.dev/?site=vhtforge-blogspot",
         idElemento: "contador-vhtforge-blogspot"
       },
