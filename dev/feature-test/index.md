@@ -29,6 +29,17 @@ You can also combine **bold and *italic* formatting**.
 
 > This is a blockquote. It can be used for notes, important information or quotations.
 
+<!-- Nota con título -->
+{% include post-elements/note.html
+  title="Good to know"
+  text="This is an informational note for the reader."
+%}
+
+<!-- Nota sin título -->
+{% include post-elements/note.html
+  text="Remember to keep a backup before making changes."
+%}
+
 ---
 
 ## 2. Lists
