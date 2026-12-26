@@ -128,6 +128,8 @@ You can download the PDF template below:
   Download resume-template-mint.pdf
 </a>
 
+## 7.1 Downloadable files with CSS
+
 <!-- Abrir archivo TXT con CSS -->
 {% include post-elements/download.html
   file="/dev/feature-test/downloads/sample.txt"
