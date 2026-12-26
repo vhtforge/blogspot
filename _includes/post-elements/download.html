@@ -1,0 +1,21 @@
+<div class="post-download">
+  <a
+    href="{{ include.file | relative_url }}"
+    {% if include.action == "download" %}
+      download
+    {% else %}
+      target="_blank"
+      rel="noopener noreferrer"
+    {% endif %}
+  >
+    <span class="post-download-icon">
+      {% if include.action == "download" %}
+        ↓
+      {% else %}
+        ↗
+      {% endif %}
+    </span>
+
+    {{ include.name | default: "Open file" }}
+  </a>
+</div>
