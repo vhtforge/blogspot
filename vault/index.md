@@ -16,6 +16,6 @@ description: "A curated archive of useful resources, installers, manuals, driver
   {{ page.description }}
 </p>
 
-<hr>
+<span style="display: inline-block; width: 10px; height: 10px; background-color: orange; border-radius: 50%;"></span>
 
 {% include category-posts.html category=page.title %}
