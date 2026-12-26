@@ -14,7 +14,6 @@ permalink: /dev/
   A collection of development notes and useful code.
 </p>
 
-<hr>
 <span style="display: inline-block; width: 10px; height: 10px; background-color: orange; border-radius: 50%;"></span>
 
 <p class="category-publications-label">PUBLICATIONS</p>
