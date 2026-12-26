@@ -1,13 +1,51 @@
+<div class="post-code">
 
-{% if include.title %}
   <div class="post-code-title">
-    {{ include.title }}
-    {% if include.language %}
-      <span>{{ include.language }}</span>
-    {% endif %}
-  </div>
-{% endif %}
+    <span class="post-code-name">
+      {{ include.title | default: "Code snippet" }}
+    </span>
 
-<div class="post-code-block">
-  <pre><code class="language-{{ include.language | default: 'text' }}">{{ include.code | escape }}</code></pre>
+    <div class="post-code-actions">
+      {% if include.language %}
+        <span class="post-code-language">{{ include.language }}</span>
+      {% endif %}
+
+      <button type="button" class="post-code-copy">
+        Copy
+      </button>
+    </div>
+  </div>
+
+  <div class="post-code-block">
+    <pre><code class="language-{{ include.language | default: 'text' }}">{{ include.code | escape }}</code></pre>
+  </div>
+
 </div>
+
+<script>
+  if (!window.postCodeCopyInitialized) {
+    window.postCodeCopyInitialized = true;
+
+    document.addEventListener("click", async function(event) {
+      const button = event.target.closest(".post-code-copy");
+
+      if (!button) return;
+
+      const container = button.closest(".post-code");
+      const code = container.querySelector("pre code");
+
+      try {
+        await navigator.clipboard.writeText(code.textContent);
+        button.textContent = "Copied!";
+
+        setTimeout(() => {
+          button.textContent = "Copy";
+        }, 2000);
+
+      } catch (error) {
+        button.textContent = "Copy unavailable";
+      }
+    });
+  }
+</script>
+
