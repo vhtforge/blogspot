@@ -1,0 +1,9 @@
+<div class="post-note">
+  {% if include.title %}
+    <strong class="post-note-title">{{ include.title }}</strong>
+  {% endif %}
+
+  <div class="post-note-content">
+    {{ include.text | markdownify }}
+  </div>
+</div>
