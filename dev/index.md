@@ -16,6 +16,4 @@ description: "A collection of development notes and useful code."
   {{ page.description }}
 </p>
 
-<span style="display: inline-block; width: 10px; height: 10px; background-color: orange; border-radius: 50%;"></span>
-
 {% include category-posts.html category=page.title %}
