@@ -4,98 +4,97 @@ title: Links
 permalink: /links/
 ---
 
-<div class="links-page">
+<h1>Links</h1>
+<p>A collection of useful corners of the internet.</p>
 
-  <div class="links-heading">
-    <h1>Links</h1>
-    <p>A collection of useful corners of the internet.</p>
-  </div>
+<div class="tag-overview">
+  <strong>Browse all links</strong>
+  <span>7 links</span>
+</div>
 
-  <section class="link-category">
-    <h2>Development</h2>
+<div class="tag-cloud">
 
-    <a class="link-card" href="https://github.com/" target="_blank" rel="noopener noreferrer">
-      <span class="link-icon">⌘</span>
-      <span class="link-info">
-        <strong>GitHub</strong>
-        <small>Code hosting and collaboration.</small>
-      </span>
-      <span class="link-arrow">↗</span>
-    </a>
+  <details class="tag-group">
+    <summary>
+      <span>Development</span>
+      <small>2</small>
+    </summary>
+    <div class="tag-posts">
+      <ul>
+        <li>
+          <a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          <br><small>Code hosting and collaboration.</small>
+        </li>
+        <li>
+          <a href="https://codepen.io/" target="_blank" rel="noopener noreferrer">CodePen ↗</a>
+          <br><small>Frontend experiments and inspiration.</small>
+        </li>
+      </ul>
+    </div>
+  </details>
 
-    <a class="link-card" href="https://codepen.io/" target="_blank" rel="noopener noreferrer">
-      <span class="link-icon">⌘</span>
-      <span class="link-info">
-        <strong>CodePen</strong>
-        <small>Frontend experiments and inspiration.</small>
-      </span>
-      <span class="link-arrow">↗</span>
-    </a>
-  </section>
+  <details class="tag-group">
+    <summary>
+      <span>Systems &amp; Networking</span>
+      <small>1</small>
+    </summary>
+    <div class="tag-posts">
+      <ul>
+        <li>
+          <a href="https://www.kernel.org/" target="_blank" rel="noopener noreferrer">Linux Kernel ↗</a>
+          <br><small>Official Linux kernel resources.</small>
+        </li>
+      </ul>
+    </div>
+  </details>
 
-  <section class="link-category">
-    <h2>Systems & Networking</h2>
+  <details class="tag-group">
+    <summary>
+      <span>Security &amp; Privacy</span>
+      <small>2</small>
+    </summary>
+    <div class="tag-posts">
+      <ul>
+        <li>
+          <a href="https://owasp.org/" target="_blank" rel="noopener noreferrer">OWASP ↗</a>
+          <br><small>Application security resources.</small>
+        </li>
+        <li>
+          <a href="https://www.privacyguides.org/" target="_blank" rel="noopener noreferrer">Privacy Guides ↗</a>
+          <br><small>Privacy and security recommendations.</small>
+        </li>
+      </ul>
+    </div>
+  </details>
 
-    <a class="link-card" href="https://www.kernel.org/" target="_blank" rel="noopener noreferrer">
-      <span class="link-icon">⌘</span>
-      <span class="link-info">
-        <strong>Linux Kernel</strong>
-        <small>Official Linux kernel resources.</small>
-      </span>
-      <span class="link-arrow">↗</span>
-    </a>
-  </section>
+  <details class="tag-group">
+    <summary>
+      <span>Learning</span>
+      <small>1</small>
+    </summary>
+    <div class="tag-posts">
+      <ul>
+        <li>
+          <a href="https://developer.mozilla.org/" target="_blank" rel="noopener noreferrer">MDN Web Docs ↗</a>
+          <br><small>Web development documentation and guides.</small>
+        </li>
+      </ul>
+    </div>
+  </details>
 
-  <section class="link-category">
-    <h2>Security & Privacy</h2>
-
-    <a class="link-card" href="https://owasp.org/" target="_blank" rel="noopener noreferrer">
-      <span class="link-icon">⌘</span>
-      <span class="link-info">
-        <strong>OWASP</strong>
-        <small>Application security resources.</small>
-      </span>
-      <span class="link-arrow">↗</span>
-    </a>
-
-    <a class="link-card" href="https://www.privacyguides.org/" target="_blank" rel="noopener noreferrer">
-      <span class="link-icon">⌘</span>
-      <span class="link-info">
-        <strong>Privacy Guides</strong>
-        <small>Privacy and security recommendations.</small>
-      </span>
-      <span class="link-arrow">↗</span>
-    </a>
-  </section>
-
-  <section class="link-category">
-    <h2>Learning</h2>
-
-    <a class="link-card" href="https://developer.mozilla.org/" target="_blank" rel="noopener noreferrer">
-      <span class="link-icon">⌘</span>
-      <span class="link-info">
-        <strong>MDN Web Docs</strong>
-        <small>Web development documentation and guides.</small>
-      </span>
-      <span class="link-arrow">↗</span>
-    </a>
-  </section>
-
-  <section class="link-category">
-    <h2>Tools & Utilities</h2>
-
-    <a class="link-card" href="https://regex101.com/" target="_blank" rel="noopener noreferrer">
-      <span class="link-icon">⌘</span>
-      <span class="link-info">
-        <strong>Regex101</strong>
-        <small>Online regular expression tester.</small>
-      </span>
-      <span class="link-arrow">↗</span>
-    </a>
-  </section>
-
-  <div class="links-footer">
-    A personal collection of useful places around the web.
-  </div>
+  <details class="tag-group">
+    <summary>
+      <span>Tools &amp; Utilities</span>
+      <small>1</small>
+    </summary>
+    <div class="tag-posts">
+      <ul>
+        <li>
+          <a href="https://regex101.com/" target="_blank" rel="noopener noreferrer">Regex101 ↗</a>
+          <br><small>Online regular expression tester.</small>
+        </li>
+      </ul>
+    </div>
+  </details>
 
 </div>
