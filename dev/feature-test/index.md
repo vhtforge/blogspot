@@ -146,7 +146,27 @@ You can download the PDF template below:
 
 ---
 
-## 8. Final notes
+## 8. Code Block
+
+
+{% capture example_code %}
+function greet(name) {
+  return `Hello, ${name}!`;
+}
+
+console.log(greet("Alicia"));
+{% endcapture %}
+
+{% include post-elements/code.html
+  title="Greeting function"
+  language="javascript"
+  code=example_code
+%}
+
+
+---
+
+## 9. Final notes
 
 If everything looks correct, this publication confirms that the main Markdown elements are working.
 
