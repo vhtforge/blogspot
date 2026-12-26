@@ -926,3 +926,35 @@ a {
   font-style: italic;
   line-height: 1.5;
 }
+
+
+/* Post notes */
+
+.post-note {
+  margin: 22px 0;
+  padding: 15px 18px;
+  border-left: 3px solid #E9A04B;
+  background: #FFF8F0;
+  border-radius: 3px;
+}
+
+.post-note-title {
+  display: block;
+  margin-bottom: 6px;
+  color: #895B32;
+  font-size: 13px;
+}
+
+.post-note-content {
+  color: #666666;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.post-note-content p {
+  margin: 0;
+}
+
+.post-note-content p + p {
+  margin-top: 8px;
+}
