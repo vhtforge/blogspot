@@ -129,9 +129,8 @@ permalink: /settings/
         idElemento: "contador-vhtforge-dv"
       }
     ];
-
     sitios.forEach(sitio => {
-      fetch(sitio.url) // Por defecto fetch usa el método GET
+      fetch(sitio.url)
         .then(res => {
           if (!res.ok) throw new Error(`Código ${res.status}`);
           return res.json();
