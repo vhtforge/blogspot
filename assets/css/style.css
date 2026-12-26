@@ -989,3 +989,34 @@ a {
 .post-warning-content p + p {
   margin-top: 8px;
 }
+
+
+/* Post downloads */
+
+.post-download {
+  margin: 12px 0;
+}
+
+.post-download a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 14px;
+  border: 1px solid #E8E8E8;
+  border-radius: 4px;
+  color: #895B32;
+  background: #FAFAFA;
+  font-size: 13px;
+  text-decoration: none;
+  transition: background 0.2s, border-color 0.2s;
+}
+
+.post-download a:hover {
+  background: #FFF3E5;
+  border-color: #E9C59D;
+}
+
+.post-download-icon {
+  font-size: 15px;
+  font-weight: bold;
+}
