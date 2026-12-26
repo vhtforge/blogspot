@@ -958,3 +958,34 @@ a {
 .post-note-content p + p {
   margin-top: 8px;
 }
+
+
+/* Post warnings */
+
+.post-warning {
+  margin: 22px 0;
+  padding: 15px 18px;
+  border-left: 3px solid #D66A5E;
+  background: #FFF3F1;
+  border-radius: 3px;
+}
+
+.post-warning-title {
+  margin-bottom: 6px;
+  color: #A8463C;
+  font-size: 13px;
+}
+
+.post-warning-content {
+  color: #765B58;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.post-warning-content p {
+  margin: 0;
+}
+
+.post-warning-content p + p {
+  margin-top: 8px;
+}
