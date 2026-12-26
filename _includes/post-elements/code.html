@@ -1,0 +1,13 @@
+
+{% if include.title %}
+  <div class="post-code-title">
+    {{ include.title }}
+    {% if include.language %}
+      <span>{{ include.language }}</span>
+    {% endif %}
+  </div>
+{% endif %}
+
+<div class="post-code-block">
+  <pre><code class="language-{{ include.language | default: 'text' }}">{{ include.code | escape }}</code></pre>
+</div>
