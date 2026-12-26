@@ -87,34 +87,36 @@
 
 
   
-  <!-- Cloudflare KV: Global visitor tracking -->
-  <script>
-    document.addEventListener("DOMContentLoaded", () => {
-      // 1. Apuntamos directamente a tu Worker con un nombre fijo para todo el blog
-      const urlWorker = "https://visitas.vhtforge.workers.dev/?site=vhtforge";
-      const claveSesion = "visita_registrada_vhtforge";
-
-      // 2. Evitamos sumar al recargar (F5): si ya entró en esta pestaña usa GET, si es nuevo usa POST
-      const metodo = sessionStorage.getItem(claveSesion) ? "GET" : "POST";
-
-      fetch(urlWorker, { method: metodo })
-        .then(res => res.json())
-        .then(data => {
-          if (metodo === "POST") {
-            sessionStorage.setItem(claveSesion, "true");
+ <!-- Cloudflare KV: Global visitor tracking (Write only script for two sites: POST) -->
+ <script>
+      document.addEventListener("DOMContentLoaded", () => {
+        const sitios = [
+          { 
+            nombre: "vhtforge", 
+            url: "https://visitas.vhtforge.workers.dev/?site=vhtforge" 
+          },
+          { 
+            nombre: "vhtforge-fotolog", 
+            url: "https://visitas.vhtforge.workers.dev/?site=vhtforge-blogspot" 
           }
-          // 3. Si el usuario está en la página de Settings, mostramos el total
-          const contadorEl = document.getElementById("contador-visitas");
-          if (contadorEl) {
-            contadorEl.innerText = data.views;
-          }
-        })
-        .catch(err => console.error("Error en contador:", err));
-    });
-  </script>
-
-
-
+        ];
+        sitios.forEach(sitio => {
+          const claveSesion = `visita_registrada_${sitio.nombre}`;
+          if (sessionStorage.getItem(claveSesion)) return;
+          fetch(sitio.url, { method: "POST" })
+            .then(res => {
+              if (res.ok) {
+                sessionStorage.setItem(claveSesion, "true");
+              } else {
+                console.warn(`Fallo en ${sitio.nombre}: Código ${res.status}`);
+              }
+            })
+            .catch(err => {
+              console.error(`Error de conexión con ${sitio.nombre}:`, err);
+            });
+        });
+      });
+</script>
 
 
   
