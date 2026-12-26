@@ -40,6 +40,12 @@ You can also combine **bold and *italic* formatting**.
   text="Remember to keep a backup before making changes."
 %}
 
+<!-- Nota para mostrar warnings -->
+{% include post-elements/warning.html
+  title="Important warning"
+  text="Do not delete system files unless you understand their purpose."
+%}
+
 ---
 
 ## 2. Lists
