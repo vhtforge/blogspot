@@ -73,12 +73,12 @@ permalink: /settings/
     <section class="settings-card">
       <h2>⛨ Privacy</h2>
       <p>This is a public, static website. No user accounts or login are required.</p>
-      <p class="settings-note">ϰ VISITOR STATICS:</p>
-      <p>CV: <span id="contador-vhtforge-cv">Cargando...</span></p>
-      <p>Fotolog: <span id="contador-vhtforge-fotolog">Cargando...</span></p>
-      <p>Blogspot: <span id="contador-vhtforge-blogspot">Cargando...</span></p>
-      <p>Portfolio<span id="contador-vhtforge-portfolio">Cargando...</span></p>
-      <p>Digital Vault: <span id="contador-vhtforge-dv">Cargando...</span></p>
+      <p class="settings-note">VISITOR STATICS:</p>
+      <p>CV:/> <span id="contador-vhtforge-cv">Cargando...</span></p>
+      <p>Fotolog:/> <span id="contador-vhtforge-fotolog">Cargando...</span></p>
+      <p>Blogspot:/> <span id="contador-vhtforge-blogspot">Cargando...</span></p>
+      <p>Portfolio:/><span id="contador-vhtforge-portfolio">Cargando...</span></p>
+      <p>Digital Vault:/> <span id="contador-vhtforge-dv">Cargando...</span></p>
     </section>
 
   </div>
