@@ -6,7 +6,7 @@ subtitle: "How-to guides, tips, cheat sheets and technical notes."
 description: "A practical collection of procedures, documentation and useful knowledge."
 ---
 
-<h1>{{ page.title }}</h1>
+<h1>KNOWLEDGE BASE</h1>
 
 <h2 class="category-page-subtitle">
   {{ page.subtitle }}
