@@ -2,10 +2,20 @@
 layout: default
 title: VAULT
 permalink: /vault/
+subtitle: Resources, tools and things worth keeping.
+description: A curated archive of useful resources, installers, manuals, drivers, downloads and interesting projects.
 ---
 
-# Vault
+<h1>{{ page.title }}</h1>
 
-Resources, tools and things worth keeping.
+<h2 class="category-page-subtitle">
+  {{ page.subtitle }}
+</h2>
 
-A curated archive of useful resources, installers, manuals, drivers, downloads and interesting projects.
+<p class="category-page-description">
+  {{ page.description }}
+</p>
+
+<hr>
+
+{% include category-posts.html category=page.title %}
