@@ -1074,3 +1074,79 @@ a {
   font-family: inherit;
   white-space: pre;
 }
+
+
+
+/* Post code blocks */
+
+.post-code {
+  margin: 22px 0;
+}
+
+.post-code-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  padding: 9px 13px;
+  background: #F3F3F3;
+  border: 1px solid #E8E8E8;
+  border-bottom: 0;
+  border-radius: 4px 4px 0 0;
+}
+
+.post-code-name {
+  color: #555555;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.post-code-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.post-code-language {
+  color: #999999;
+  font-size: 10px;
+  text-transform: uppercase;
+}
+
+.post-code-copy {
+  padding: 4px 9px;
+  border: 1px solid #DDDDDD;
+  border-radius: 3px;
+  background: #FFFFFF;
+  color: #777777;
+  font-size: 10px;
+  cursor: pointer;
+}
+
+.post-code-copy:hover {
+  background: #FFF3E5;
+  border-color: #E9C59D;
+  color: #895B32;
+}
+
+.post-code-block {
+  overflow-x: auto;
+  background: #F8F8F8;
+  border: 1px solid #E8E8E8;
+  border-radius: 0 0 4px 4px;
+}
+
+.post-code-block pre {
+  margin: 0;
+  padding: 16px;
+  overflow-x: auto;
+  color: #444444;
+  font-family: Consolas, monospace;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.post-code-block code {
+  font-family: inherit;
+  white-space: pre;
+}
