@@ -4,18 +4,34 @@ title: About Me
 permalink: /about/
 ---
 
-# About Me
+<h1>About Me</h1>
 
-Hello, I'm Alicia.
+<h2>Hello, I'm Alicia.</h2>
 
-Welcome to my little corner of the internet.
+<p>Welcome to my little corner of the internet.</p>
 
-**The Underworld** is my personal archive: a place for technology, programming, digital tools, experiments, documentation and things worth keeping.
+<p class="about-quote">
+  A place for everything I discover and don't want to forget.
+</p>
 
-Some notes are practical, some are experimental, and others are simply things I don't want to forget.
+<hr>
 
-Think of it as my own little knowledge repository.
+<h3>The Underworld</h3>
 
----
+<p>
+  My personal archive for technology, programming, digital tools,
+  experiments, documentation, and things worth keeping.
+</p>
 
-*Collect. Document. Preserve.*
+<p>
+  Some notes are practical, some are experimental, and others are
+  simply things I don't want to forget.
+</p>
+
+<p>Think of it as my own little knowledge repository.</p>
+
+<hr>
+
+<p class="about-motto">
+  Collect. Document. Preserve.
+</p>
