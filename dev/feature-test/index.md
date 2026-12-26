@@ -77,16 +77,11 @@ Inline code example: `console.log("Hello World");`
 
 ## 5. Images
 
-<figure>
-  <img
-    src="{{ '/dev/feature-test/images/test-image.jpg' | relative_url }}"
-    alt="A sample image for testing The Underworld"
-  >
-  <figcaption>
-    Figure 1. Sample image used to test image rendering and captions.
-  </figcaption>
-</figure>
-
+{% include post-elements/image.html
+  src="/dev/feature-test/images/test-image.jpg"
+  alt="A sample image for testing The Underworld"
+  caption="Figure 1. Sample image used to test image rendering and captions."
+%}
 
 ---
 
