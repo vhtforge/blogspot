@@ -75,7 +75,7 @@ permalink: /settings/
       <p>This is a public, static website. No user accounts or login are required.</p>
       <p class="settings-note">VISITOR STATICS:</p>
       <p>Blogspot:/> <strong><span id="contador-vhtforge-blogspot">Cargando...</span></strong></p>
-      <p>CV:/> <strong><span id="contador-vhtforge-cv"><strong>Cargando...</span></strong></p>      
+      <p>CV:/> <strong><span id="contador-vhtforge-cv">Cargando...</span></strong></p>      
       <p>Digital Vault:/> <strong><span id="contador-vhtforge-dv">Cargando...</span></strong></p>
       <p>Fotolog:/> <strong><span id="contador-vhtforge-fotolog">Cargando...</span></strong></p>
       <p>Portfolio:/> <strong><span id="contador-vhtforge-portfolio">Cargando...</span></strong></p>
