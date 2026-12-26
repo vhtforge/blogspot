@@ -15,6 +15,7 @@ permalink: /dev/
 </p>
 
 <hr>
+<span style="display: inline-block; width: 10px; height: 10px; background-color: orange; border-radius: 50%;"></span>
 
 <p class="category-publications-label">PUBLICATIONS</p>
 
