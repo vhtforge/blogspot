@@ -773,3 +773,23 @@ a {
   }
 }
 
+
+
+/* About Me */
+
+.about-quote {
+  margin: 25px 0;
+  color: #895B32;
+  font-size: 17px;
+  font-style: italic;
+  line-height: 1.7;
+}
+
+.about-motto {
+  margin-top: 28px;
+  color: #999999;
+  font-size: 14px;
+  font-style: italic;
+  text-align: center;
+  letter-spacing: 1px;
+}
