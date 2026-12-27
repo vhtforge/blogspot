@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Feature Test"
+subtitle: "Testing the publication components and layout"
 date: 2001-07-17
 author: Admin
 category: DEV
