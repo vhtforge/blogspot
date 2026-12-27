@@ -1422,11 +1422,11 @@ a {
 
 .home-image {
   display: block;
-  width: 100%;
-  max-width: 680px;
-  height: auto;
+  width: 220px;
+  height: 220px;
   margin: 25px auto 0;
-  object-fit: contain;
+  border-radius: 50%;
+  object-fit: cover;
 }
 
 @media (max-width: 600px) {
