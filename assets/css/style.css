@@ -1254,8 +1254,8 @@ a {
 
 .post-content li {
   padding-left: 4px;
-  margin-bottom: 9px;
-  line-height: 1.7;
+  margin-bottom: 5px;
+  line-height: 1;
 }
 
 .post-content li::marker {
@@ -1266,8 +1266,8 @@ a {
 .post-content ol ol,
 .post-content ul ol,
 .post-content ol ul {
-  margin-top: 8px;
-  margin-bottom: 8px;
+  margin-top: 4px;
+  margin-bottom: 4px;
 }
 
 .post-content li:last-child {
