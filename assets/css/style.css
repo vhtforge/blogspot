@@ -1241,3 +1241,35 @@ a {
   text-transform: uppercase;
 }
 
+
+
+
+/* Post lists */
+.post-content ul,
+.post-content ol {
+  margin: 16px 0 20px;
+  padding-left: 28px;
+  color: #444;
+}
+
+.post-content li {
+  padding-left: 4px;
+  margin-bottom: 9px;
+  line-height: 1.7;
+}
+
+.post-content li::marker {
+  color: #999;
+}
+
+.post-content ul ul,
+.post-content ol ol,
+.post-content ul ol,
+.post-content ol ul {
+  margin-top: 8px;
+  margin-bottom: 8px;
+}
+
+.post-content li:last-child {
+  margin-bottom: 0;
+}
