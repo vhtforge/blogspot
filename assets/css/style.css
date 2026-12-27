@@ -1360,3 +1360,47 @@ a {
 
 
 
+
+
+/* HOME INTRO */
+
+.home-intro {
+  border-left: 4px solid #E58A3A;
+  padding: 6px 0 6px 16px;
+  margin: 8px 0 28px;
+}
+
+.home-text {
+  max-width: 950px;
+}
+
+.home-label {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 2px;
+  letter-spacing: 0.3px;
+}
+
+.home-text h1 {
+  margin: 0 0 22px;
+  font-size: 30px;
+  font-weight: 400;
+}
+
+.home-byline {
+  margin: 0 0 20px;
+}
+
+.home-tagline {
+  margin-bottom: 22px;
+}
+
+.home-text h2 {
+  font-size: 23px;
+  margin: 0 0 22px;
+}
+
+.home-description {
+  margin: 0;
+  line-height: 1.6;
+}
