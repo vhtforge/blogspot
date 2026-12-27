@@ -1273,3 +1273,25 @@ a {
 .post-content li:last-child {
   margin-bottom: 0;
 }
+
+
+
+
+/* Post content links */
+.post-content a {
+  color: #65758b;
+  text-decoration: underline;
+  text-decoration-color: #c5ccd5;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+  transition: color 0.2s ease, text-decoration-color 0.2s ease;
+}
+
+.post-content a:hover {
+  color: #a17a9b;
+  text-decoration-color: #a17a9b;
+}
+
+.post-content a:visited {
+  color: #8b7895;
+}
