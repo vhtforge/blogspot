@@ -64,7 +64,32 @@ You can also combine **bold and *italic* formatting**.
 3. Edit the Markdown file.
 
 
-<!-- File Tree -->
+## Expandable List
+
+<details>
+  <summary>Project files</summary>
+
+  <ul>
+    <li>index.html</li>
+    <li>README.md</li>
+    <li>assets/</li>
+    <li>config.yml</li>
+  </ul>
+</details>
+
+<details>
+  <summary>Useful commands</summary>
+
+  <ul>
+    <li><code>git status</code></li>
+    <li><code>git add .</code></li>
+    <li><code>git commit</code></li>
+  </ul>
+</details>
+
+
+## File Tree
+
 {% capture project_tree %}
 my-project/
 ├── assets/
@@ -161,7 +186,7 @@ You can download the PDF template below:
   Download resume-template-mint.pdf
 </a>
 
-## 7.1 Downloadable files with CSS
+## Downloadable files with CSS
 
 <!-- Abrir archivo TXT con CSS -->
 {% include post-elements/download.html
