@@ -184,4 +184,3 @@ If everything looks correct, this publication confirms that the main Markdown el
 
 **End of test publication.**
 
-*Posted from The Underworld.*
