@@ -1244,6 +1244,8 @@ a {
 
 
 
+
+
 /* Post lists */
 .post-content ul,
 .post-content ol {
@@ -1295,4 +1297,16 @@ a {
 
 .post-content a:visited {
   color: #A97855;
+}
+
+
+
+
+
+/* Expandable lists */
+.post-content details summary {
+  cursor: pointer;
+}
+.post-content details summary::marker {
+  color: #FFA500;
 }
