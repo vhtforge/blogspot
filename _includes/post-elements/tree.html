@@ -1,0 +1,7 @@
+<div class="post-tree">
+  {% if include.title %}
+    <div class="post-tree-title">{{ include.title }}</div>
+  {% endif %}
+
+  <pre><code>{{ include.tree | strip | escape }}</code></pre>
+</div>
