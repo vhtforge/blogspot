@@ -1249,7 +1249,7 @@ a {
 .post-content ol {
   margin: 16px 0 20px;
   padding-left: 28px;
-  color: #FFA500;
+  color: #444;
 }
 
 .post-content li {
@@ -1259,7 +1259,7 @@ a {
 }
 
 .post-content li::marker {
-  color: #999;
+  color: #FFA500;
 }
 
 .post-content ul ul,
