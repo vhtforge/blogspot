@@ -2,7 +2,7 @@
 layout: post
 title: "Post Elements – Code Reference"
 subtitle: "A practical guide to formatting posts in The Underworld."
-date: 2026-12-27 00:00:00 -0600
+date: 2026-12-27
 author: Alicia
 category: KB
 tags:
