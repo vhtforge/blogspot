@@ -1277,21 +1277,22 @@ a {
 
 
 
+
 /* Post content links */
 .post-content a {
-  color: #65758b;
+  color: #C47A45;
   text-decoration: underline;
-  text-decoration-color: #c5ccd5;
+  text-decoration-color: #E8C9AE;
   text-decoration-thickness: 1px;
   text-underline-offset: 3px;
   transition: color 0.2s ease, text-decoration-color 0.2s ease;
 }
 
 .post-content a:hover {
-  color: #a17a9b;
-  text-decoration-color: #a17a9b;
+  color: #A85F32;
+  text-decoration-color: #A85F32;
 }
 
 .post-content a:visited {
-  color: #8b7895;
+  color: #A97855;
 }
