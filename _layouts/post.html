@@ -3,11 +3,25 @@ layout: default
 ---
 
 <article class="post">
-  <h1>{{ page.title }}</h1>
+  <header class="post-header">
+    <h1>{{ page.title }}</h1>
 
-  <div class="post-meta">
-    Posted by {{ page.author | default: site.author }}
-  </div>
+    <div class="post-meta">
+      {% if page.date %}
+        <span>{{ page.date | date: "%B %-d, %Y" }}</span>
+      {% endif %}
+
+      {% if page.author or site.author %}
+        <span>· Posted by {{ page.author | default: site.author }}</span>
+      {% endif %}
+    </div>
+
+    {% if page.category %}
+      <div class="post-category">
+        {{ page.category }}
+      </div>
+    {% endif %}
+  </header>
 
   <div class="post-content">
     {{ content }}
@@ -20,9 +34,8 @@ layout: default
       {% endfor %}
     </div>
   {% endif %}
-  
+
   <footer class="post-footer">
     <span>Posted from The Underworld.</span>
   </footer>
-
 </article>
