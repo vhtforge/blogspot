@@ -62,6 +62,22 @@ You can also combine **bold and *italic* formatting**.
 2. Find the publication folder.
 3. Edit the Markdown file.
 
+
+<!-- File Tree -->
+{% capture project_tree %}
+my-project/
+├── assets/
+│   ├── css/
+│   │   └── style.css
+│   └── images/
+├── index.html
+└── README.md
+{% endcapture %}
+
+{% include post-elements/tree.html title="Project structure" tree=project_tree %}
+
+
+
 ---
 
 ## 3. Tables
@@ -88,6 +104,22 @@ console.log(greet("Alicia"));
 ```
 
 Inline code example: `console.log("Hello World");`
+
+
+<!-- Code Block -->
+{% capture example_code %}
+function greet(name) {
+  return `Hello, ${name}!`;
+}
+
+console.log(greet("Alicia"));
+{% endcapture %}
+
+{% include post-elements/code.html
+  title="Greeting function"
+  language="javascript"
+  code=example_code
+%}
 
 ---
 
@@ -146,27 +178,7 @@ You can download the PDF template below:
 
 ---
 
-## 8. Code Block
-
-
-{% capture example_code %}
-function greet(name) {
-  return `Hello, ${name}!`;
-}
-
-console.log(greet("Alicia"));
-{% endcapture %}
-
-{% include post-elements/code.html
-  title="Greeting function"
-  language="javascript"
-  code=example_code
-%}
-
-
----
-
-## 9. Final notes
+## 8. Final notes
 
 If everything looks correct, this publication confirms that the main Markdown elements are working.
 
