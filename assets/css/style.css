@@ -1346,3 +1346,13 @@ a {
   border-top: 1px solid #E8C9AE;
   margin: 28px 0;
 }
+
+
+
+
+
+
+/* Italic text */
+.post-content em {
+  color: #A97855;
+}
