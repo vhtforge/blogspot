@@ -5,7 +5,11 @@ subtitle: "A practical guide to formatting posts in The Underworld."
 date: 2026-12-27 00:00:00 -0600
 author: Alicia
 category: KB
-tags: [reference, markdown, liquid, post-elements]
+tags:
+- reference
+- markdown
+- liquid
+- post-elements
 permalink: /kb/post-elements-code-reference/
 ---
 
