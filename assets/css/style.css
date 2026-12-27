@@ -1207,10 +1207,20 @@ a {
 /* Post header */
 .post-header {
   margin-bottom: 28px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #e5e5e5;
 }
 
 .post-header h1 {
-  margin-bottom: 8px;
+  margin-bottom: 6px;
+}
+
+.post-subtitle {
+  margin: 0 0 12px;
+  color: #777;
+  font-size: 16px;
+  line-height: 1.5;
+  font-weight: 400;
 }
 
 .post-meta {
@@ -1230,3 +1240,4 @@ a {
   letter-spacing: 0.6px;
   text-transform: uppercase;
 }
+
