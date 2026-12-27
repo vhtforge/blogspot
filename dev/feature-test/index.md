@@ -30,18 +30,18 @@ You can also combine **bold and *italic* formatting**.
 
 > This is a blockquote. It can be used for notes, important information or quotations.
 
-## Nota con título
+### Nota con título
 {% include post-elements/note.html
   title="Good to know"
   text="This is an informational note for the reader."
 %}
 
-## Nota sin título
+### Nota sin título
 {% include post-elements/note.html
   text="Remember to keep a backup before making changes."
 %}
 
-# Nota para mostrar warnings
+### Nota para mostrar warnings
 {% include post-elements/warning.html
   title="Important warning"
   text="Do not delete system files unless you understand their purpose."
@@ -64,7 +64,7 @@ You can also combine **bold and *italic* formatting**.
 3. Edit the Markdown file.
 
 
-## Expandable List
+### Expandable List
 
 <details>
   <summary>Project files</summary>
@@ -88,7 +88,7 @@ You can also combine **bold and *italic* formatting**.
 </details>
 
 
-## File Tree
+### File Tree
 
 {% capture project_tree %}
 my-project/
@@ -132,7 +132,7 @@ console.log(greet("Alicia"));
 Inline code example: `console.log("Hello World");`
 
 
-<!-- Code Block -->
+### Code block
 {% capture example_code %}
 function greet(name) {
   return `Hello, ${name}!`;
@@ -186,7 +186,7 @@ You can download the PDF template below:
   Download resume-template-mint.pdf
 </a>
 
-## Downloadable files with CSS
+### Downloadable files with CSS
 
 <!-- Abrir archivo TXT con CSS -->
 {% include post-elements/download.html
