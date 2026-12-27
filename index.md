@@ -6,21 +6,18 @@ permalink: /
 
 <div class="home-intro">
 
-  <div class="home-text">
+  <div class="home-label">HELLO, INTERNET.</div>
 
-    <div class="home-label">THE UNDERWORLD · PERSONAL ARCHIVE</div>
+  <h1>Welcome to The Underworld.</h1>
 
-    <h1>Welcome to The Underworld</h1>
+  <p class="home-byline">A personal archive by Alicia.</p>
 
-    <p class="home-byline">A personal archive by Alicia</p>
+  <div class="home-welcome">
 
-    <div class="home-tagline">Collect. Document. Preserve.</div>
-
-    <h2>A place for things worth keeping.</h2>
+    <h2>Collect. Document. Preserve.</h2>
 
     <p class="home-description">
-      A personal corner of the internet dedicated to notes, knowledge,
-      experiments, useful tools and things worth keeping.
+      A place for notes, discoveries, experiments and everything worth keeping.
     </p>
 
   </div>
