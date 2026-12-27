@@ -1334,3 +1334,15 @@ a {
 .post-content blockquote p + p {
   margin-top: 10px;
 }
+
+
+
+
+
+
+/* Post horizontal rules */
+.post-content hr {
+  border: 0;
+  border-top: 1px solid #E8C9AE;
+  margin: 28px 0;
+}
