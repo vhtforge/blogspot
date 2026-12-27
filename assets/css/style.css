@@ -1310,3 +1310,27 @@ a {
 .post-content details summary::marker {
   color: #FFA500;
 }
+
+
+
+
+
+
+/* Post blockquotes */
+.post-content blockquote {
+  margin: 22px 0;
+  padding: 14px 18px;
+  border-left: 3px solid #C47A45;
+  background: #FAF8F6;
+  color: #666;
+  border-radius: 0 4px 4px 0;
+}
+
+.post-content blockquote p {
+  margin: 0;
+  line-height: 1.7;
+}
+
+.post-content blockquote p + p {
+  margin-top: 10px;
+}
