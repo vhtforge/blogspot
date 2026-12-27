@@ -1150,3 +1150,40 @@ a {
   font-family: inherit;
   white-space: pre;
 }
+
+
+
+/* Post element: File tree */
+.post-tree {
+  margin: 20px 0;
+  border: 1px solid #e5e5e5;
+  border-radius: 6px;
+  overflow: hidden;
+  background: #fafafa;
+}
+
+.post-tree-title {
+  padding: 9px 14px;
+  border-bottom: 1px solid #e5e5e5;
+  background: #f2f2f2;
+  color: #555;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.post-tree pre {
+  margin: 0;
+  padding: 16px;
+  overflow-x: auto;
+  background: transparent;
+  color: #444;
+  font-family: Consolas, "Courier New", monospace;
+  font-size: 13px;
+  line-height: 1.65;
+  white-space: pre;
+}
+
+.post-tree code {
+  font-family: inherit;
+  color: inherit;
+}
