@@ -6,14 +6,6 @@ permalink: /
 
 <div class="home-intro">
 
-  <div class="home-image-container">
-    <img
-      src="{{ '/assets/img/home.jpg' | relative_url }}"
-      alt="A black cat resting on antique books"
-      class="home-image"
-    >
-  </div>
-
   <div class="home-text">
 
     <div class="home-label">THE UNDERWORLD · PERSONAL ARCHIVE</div>
