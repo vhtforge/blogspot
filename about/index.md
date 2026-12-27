@@ -16,7 +16,6 @@ permalink: /about/
   A place for everything I discover and don't want to forget.
 </p>
 
-<span style="display: inline-block; width: 10px; height: 10px; background-color: orange; border-radius: 50%;"></span>
 <span style="display: inline-block; width: 15px; height: 3px; background-color: orange; vertical-align: middle; border-radius: 2px;"></span>
 
 <h3>The Underworld</h3>
