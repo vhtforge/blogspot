@@ -1,4 +1,3 @@
----
 layout: post
 title: "Post Elements – Code Reference"
 subtitle: "A practical guide to formatting posts in The Underworld."
@@ -7,7 +6,7 @@ author: Alicia
 category: KB
 tags: [reference, markdown, liquid, post-elements]
 permalink: /kb/post-elements-code-reference/
----
+
 
 
 # Post Elements – Code Reference
