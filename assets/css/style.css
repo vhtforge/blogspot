@@ -1538,6 +1538,10 @@ a {
   display: none;
 }
 
+.my-blog[open] .notification-popup-blog {
+  display: block;
+}
+
 .notifications-popup-blog {
   position: absolute;
   top: calc(100% + 10px);
