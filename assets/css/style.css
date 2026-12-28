@@ -1488,6 +1488,7 @@ a {
 .my-stuff-popup strong {
   display: block;
   margin-bottom: 5px;
+  color: #444;
 }
 
 .my-stuff-popup p {
