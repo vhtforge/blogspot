@@ -70,7 +70,7 @@ permalink: /settings/
         <dt>Modification Guidelines</dt>
         <dd>Before making any changes to the site, consult: 
         {% include post-elements/download.html
-         file="blogspot/kb/post-elements-code-reference/index.md"
+         file="kb/post-elements-code-reference/index.md"
          name="Code Reference"%}
          </dd>
       </dl>
