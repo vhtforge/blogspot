@@ -34,6 +34,8 @@ permalink: /about/
 <p>Think of it as my own little knowledge repository.</p>
 </div>
 
+<br>
+
 <hr>
 
 <p class="about-motto">
