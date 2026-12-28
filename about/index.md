@@ -6,12 +6,11 @@ permalink: /about/
 
 <div class="about-content">
 
-<h1>[About Me]</h1>
-
-<h2>Hello, I'm Alicia.</h2>
+<h1>About Me</h1>
 
 <div class="about-info">
-<h2>Welcome to my little corner of the internet.</h2>
+<h2>Hello, I'm Alicia.</h2>
+<h4>Welcome to my little corner of the internet.</h4>
 <p class="about-quote">
   A place for everything I discover and don't want to forget.
 </p>
