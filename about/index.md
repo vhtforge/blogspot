@@ -30,6 +30,8 @@ permalink: /about/
 
 <p>Think of it as my own little knowledge repository.</p>
 
+<br>
+
 <p class="about-copyright">
 ©<span id="year"></span> | VHTForge
 </p>
