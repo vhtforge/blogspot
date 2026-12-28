@@ -11,9 +11,7 @@ permalink: /about/
 <div class="about-info">
 <h2>Hello, I'm Alicia.</h2>
 <h4>Welcome to my little corner of the internet.</h4>
-<p class="about-quote">
-  A place for everything I discover and don't want to forget.
-</p>
+<p>A place for everything I discover and don't want to forget.</p>
 </div>
 
 
