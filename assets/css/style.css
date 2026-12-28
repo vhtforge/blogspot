@@ -151,13 +151,6 @@ body {
   border-bottom: 1px solid var(--border);
 }
 
-.my-stuff {
-  color: var(--orange);
-  text-decoration: none;
-  font-size: 21px;
-  font-weight: bold;
-}
-
 .category-links {
   display: flex;
   align-items: center;
@@ -1503,17 +1496,22 @@ a {
 
 /* MY STUFF POPUP */
 
-.my-stuff {
+
+.my-blog {
+  color: var(--orange);
+  text-decoration: none;
+  font-size: 21px;
+  font-weight: bold;
   position: relative;
   display: inline-block;
 }
 
-.my-stuff summary {
+.my-blog summary {
   cursor: pointer;
   list-style: none;
 }
 
-.my-stuff summary::-webkit-details-marker {
+.my-blog summary::-webkit-details-marker {
   display: none;
 }
 
