@@ -1506,7 +1506,7 @@ a {
   font-size: 13px;
   margin-bottom: 5px;
   color: #777;
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: Consolas, monospace;
 }
 
 .my-stuff-popup p {
