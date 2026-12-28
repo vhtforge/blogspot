@@ -1517,7 +1517,7 @@ a {
 /* MY STUFF POPUP */
 
 
-.my-blog {
+.notifications summary-popup-blog {
   color: var(--orange);
   text-decoration: none;
   font-size: 21px;
