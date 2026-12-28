@@ -163,12 +163,14 @@ function playSoftPop() {
 
 <script>
   document.addEventListener('click', function(event) {
-    const notifications = document.querySelector('.notifications');
-    if (notifications && !notifications.contains(event.target)) {
-      notifications.removeAttribute('open');
-    }
+    document.querySelectorAll('.notifications').forEach(function(notifications) {
+      if (!notifications.contains(event.target)) {
+        notifications.removeAttribute('open');
+      }
+    });
   });
 </script>
+
   
   
 </body>
