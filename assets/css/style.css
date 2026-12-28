@@ -1539,7 +1539,7 @@ a {
   display: block;
 }
 
-.notifications-popup-blog {
+.notification-popup-blog {
   position: absolute;
   top: calc(100% + 10px);
   right: auto;
@@ -1554,7 +1554,7 @@ a {
   font-size: 13px;
 }
 
-.notifications-popup-blog strong {
+.notification-popup-blog strong {
   display: block;
   font-size: 13px;
   margin-bottom: 5px;
@@ -1562,7 +1562,7 @@ a {
   font-family: Consolas, monospace;
 }
 
-.notifications-popup-blog p {
+.notification-popup-blog p {
   margin: 0;
   color: var(--muted);
   font-size: 12px;
