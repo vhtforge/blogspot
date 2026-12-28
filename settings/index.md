@@ -68,7 +68,11 @@ permalink: /settings/
         <dt>Comments</dt>
         <dd>Via GitHub Discussions: The Coven Lounge</dd>
         <dt>Modification Guidelines</dt>
-        <dd>Before making any changes to the site, consult: [Code Reference] (https://vhtforge.github.io/blogspot/kb/post-elements-code-reference/)</dd>
+        <dd>Before making any changes to the site, consult: 
+        {% include post-elements/download.html
+         file="blogspot/kb/post-elements-code-reference/index.md"
+         name="Code Reference"%}
+         </dd>
       </dl>
     </section>
 
