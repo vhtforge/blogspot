@@ -933,6 +933,12 @@ a {
   }
 }
 
+.about-visitor-grid {
+  display: grid !important;
+  grid-template-columns: 1fr 1fr !important;
+  outline: 3px solid red !important;
+}
+
 
 /* ==============================
    Category pages
