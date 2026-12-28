@@ -6,11 +6,11 @@ permalink: /
 
 <div class="home-intro">
 
-  <div class="home-label">HELLO, INTERNET.</div>
+  <div class="home-label">[HELLO, INTERNET]</div>
 
-  <h1>Welcome to The Underworld.</h1>
+  <h1>Welcome to The Underworld</h1>
 
-  <p class="home-byline">A personal archive by Alicia.</p>
+  <p class="home-byline">A personal archive by <strong>Alicia</strong></p>
 
   <div class="home-welcome">
 
