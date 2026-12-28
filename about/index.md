@@ -12,15 +12,17 @@ permalink: /about/
 
 <p>Welcome to my little corner of the internet.</p>
 
+<div class="home-welcome">
 <p class="about-quote">
   A place for everything I discover and don't want to forget.
 </p>
+</div>
 
 <span style="display: inline-block; width: 15px; height: 3px; background-color: orange; vertical-align: middle; border-radius: 2px;"></span>
 
 <h3>The Underworld</h3>
 
-<div class="home-welcome">
+
 <p>
   My personal archive for technology, programming, digital tools,
   experiments, documentation, and things worth keeping.
@@ -32,7 +34,7 @@ permalink: /about/
 </p>
 
 <p>Think of it as my own little knowledge repository.</p>
-</div>
+
 
 <br>
 
