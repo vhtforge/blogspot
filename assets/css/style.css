@@ -107,6 +107,7 @@ body {
   padding: 16px;
   background: white;
   border: 1px solid var(--border);
+  border-radius: 6px;
   box-shadow: 0 3px 12px rgba(0,0,0,0.08);
   z-index: 20;
 }
