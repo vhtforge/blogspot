@@ -892,7 +892,9 @@ a {
 ============================== */
 
 .about-visitor-grid {
-  display: grid;
+  display: grid !important;
+  grid-template-columns: 1fr 1fr !important;
+  outline: 3px solid red !important;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   grid-template-rows: repeat(3, min-content);
   grid-template-areas:
@@ -933,11 +935,6 @@ a {
   }
 }
 
-.about-visitor-grid {
-  display: grid !important;
-  grid-template-columns: 1fr 1fr !important;
-  outline: 3px solid red !important;
-}
 
 
 /* ==============================
