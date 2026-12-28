@@ -20,6 +20,7 @@ permalink: /about/
 
 <h3>The Underworld</h3>
 
+<div class="home-welcome">
 <p>
   My personal archive for technology, programming, digital tools,
   experiments, documentation, and things worth keeping.
@@ -31,6 +32,7 @@ permalink: /about/
 </p>
 
 <p>Think of it as my own little knowledge repository.</p>
+</div>
 
 <hr>
 
