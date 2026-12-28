@@ -1526,20 +1526,12 @@ a {
   display: inline-block;
 }
 
-.my-blog summary {
-  cursor: pointer;
-  list-style: none;
-}
-
-.my-blog summary::-webkit-details-marker {
+.notifications summary-popup-blog::-webkit-details-marker {
   display: none;
 }
 
-.my-blog[open] .notification-popup-blog {
-  display: block;
-}
 
-.notification-popup-blog {
+.notifications notification-popup-blog {
   position: absolute;
   top: calc(100% + 10px);
   right: auto;
@@ -1554,7 +1546,7 @@ a {
   font-size: 13px;
 }
 
-.notification-popup-blog strong {
+.notifications notification-popup-blog strong {
   display: block;
   font-size: 13px;
   margin-bottom: 5px;
@@ -1562,7 +1554,7 @@ a {
   font-family: Consolas, monospace;
 }
 
-.notification-popup-blog p {
+.notifications notification-popup-blog p {
   margin: 0;
   color: var(--muted);
   font-size: 12px;
