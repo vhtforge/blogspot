@@ -76,6 +76,7 @@ body {
   font-family: Consolas, monospace;
   font-size: 22px;
   font-weight: normal;
+  user-select: none; 
 }
 
 .header-user {
