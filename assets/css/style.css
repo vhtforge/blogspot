@@ -1371,10 +1371,11 @@ a {
 
 .home-label {
   color: #A66B3F;
-  font-size: 12px;
+  font-size: 10px;
   font-weight: 600;
-  letter-spacing: 1.5px;
+  letter-spacing: 2px;
   margin-bottom: 12px;
+  font-family: Monaco, "Lucida Console", monospace;
 }
 
 .home-intro h1 {
