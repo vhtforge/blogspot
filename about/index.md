@@ -18,6 +18,8 @@ permalink: /about/
 </p>
 </div>
 
+<br>
+
 <span style="display: inline-block; width: 15px; height: 3px; background-color: orange; vertical-align: middle; border-radius: 2px;"></span>
 
 <h3>The Underworld</h3>
@@ -35,9 +37,6 @@ permalink: /about/
 
 <p>Think of it as my own little knowledge repository.</p>
 
-
-<br>
-
 <hr>
 
 <p class="about-motto">
@@ -45,3 +44,7 @@ permalink: /about/
 </p>
 
 </div>
+
+<script>
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script>
