@@ -867,6 +867,7 @@ a {
 /* About Me - Reading Width */
 
 .about-content {
+  max-width: 620px;
   max-width: none;
   margin: 0;
   padding: 10px 0;
