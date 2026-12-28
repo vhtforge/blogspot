@@ -921,6 +921,17 @@ a {
   min-width: 0;
 }
 
+@media (max-width: 600px) {
+  .about-visitor-grid {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+    grid-template-areas:
+      "about"
+      "likes"
+      "dislikes"
+      "visitors";
+  }
+}
 
 
 /* ==============================
