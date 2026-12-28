@@ -44,8 +44,15 @@
   </header>
 
   <nav class="category-header">
-    <a class="my-stuff" href="{{ '/' | relative_url }}">My Blog</a>
 
+    <details class="my-stuff">
+      <summary>My Blog</summary>
+      <div class="my-stuff-popup">
+        <strong>404: Nothing interesting here...</strong>
+        <p>Or is there? 👀</p>
+      </div>
+    </details>
+    
     <div class="category-links">
       <a href="{{ '/dev/' | relative_url }}">DEV</a>
       <a href="{{ '/stack/' | relative_url }}">STACK</a>
