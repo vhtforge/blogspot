@@ -68,6 +68,7 @@ body {
   font-family: Consolas, monospace;
   font-weight: bold;
   font-size: 13px;
+  text-decoration: none;
 }
 
 .brand-name {
@@ -322,6 +323,7 @@ a {
   .brand-icon {
     width: 29px;
     height: 29px;
+    text-decoration: none;
   }
 
   .header-user > span {
