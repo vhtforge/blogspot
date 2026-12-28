@@ -881,6 +881,7 @@ a {
   font-style: bold;
   text-align: center;
   letter-spacing: 1px;
+  border-top: 1px solid #EEEEEE;
 }
 
 /* About Me - Reading Width */
