@@ -6,7 +6,7 @@ permalink: /about/
 
 <div class="about-content">
 
-<h1>About Me</h1>
+<h1>[About Me]</h1>
 
 <h2>Hello, I'm Alicia.</h2>
 
