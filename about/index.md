@@ -14,7 +14,6 @@ permalink: /about/
 <p>A place for everything I discover and don't want to forget.</p>
 </div>
 
-
 <span style="display: inline-block; width: 15px; height: 3px; background-color: orange; vertical-align: middle; border-radius: 2px;"></span>
 
 <h3>The Underworld</h3>
@@ -33,7 +32,7 @@ permalink: /about/
 
 <hr>
 
-<p class="about-motto">
+<p class="about-copyright">
 ©<span id="year"></span> | VHTForge
 </p>
 
