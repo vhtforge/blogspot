@@ -39,7 +39,7 @@ permalink: /about/
 <hr>
 
 <p class="about-motto">
- <span id="year"> | VHTForge®
+®<span id="year"> | VHTForge
 </p>
 
 </div>
