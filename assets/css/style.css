@@ -839,7 +839,7 @@ a {
 .about-info p {
   margin: 0;
   color: #777;
-  font-size: 13px;
+  font-size: 17px;
 }
 
 .about-info small {
@@ -871,9 +871,8 @@ a {
 .about-content {
   max-width: 620px;
   margin: 0;
-  padding: 10px 0;
+  padding: 5px 0;
 }
-
 
 
 
