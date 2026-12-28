@@ -828,7 +828,7 @@ a {
 ============================== */
 
 .about-info {
-  padding: 4px 24px 10px;
+  padding: 4px 24px 12px;
   margin-bottom: 18px;
   border: 1px solid #F0E5D9;
   border-left: 3px solid #F9A23B;
@@ -841,6 +841,10 @@ a {
   color: #777;
   font-size: 17px;
   font-style: italic;
+}
+
+.about-info h4 {
+  color: #E58A3A;
 }
 
 .about-info small {
