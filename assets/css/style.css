@@ -1415,10 +1415,10 @@ a {
 
 .home-welcome {
   background: #FFF7EF;
-  border-left: 3px solid #E58A3A;
+  border-left: 3px solid #F9A23B;
   border-radius: 4px;
   padding: 20px 22px;
-  max-width: 650px;
+  max-width: 620px;
 }
 
 .home-welcome h2 {
