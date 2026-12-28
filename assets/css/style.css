@@ -1409,6 +1409,11 @@ a {
   margin: 0 0 26px;
 }
 
+.home-greeting {
+  margin-bottom: 5px;
+}
+
+
 .home-welcome {
   background: #FFF7EF;
   border-left: 3px solid #E58A3A;
