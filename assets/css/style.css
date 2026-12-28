@@ -1494,4 +1494,5 @@ a {
 .my-stuff-popup p {
   margin: 0;
   color: #777;
+  font-weight: normal;
 }
