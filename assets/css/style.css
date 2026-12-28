@@ -829,7 +829,7 @@ a {
 ============================== */
 
 .about-info {
-  padding: 4px 24px 12px;
+  padding: 1px 24px 12px;
   margin-bottom: 18px;
   border: 1px solid #F0E5D9;
   border-left: 3px solid #F9A23B;
@@ -850,13 +850,13 @@ a {
 
 .about-info small {
   display: block;
-  margin-top: 8px;
   color: #AAAAAA;
   font-size: 11px;
 }
 
 .about-quote {
   margin: 25px 0;
+  margin-top: 8px;
   color: #895B32;
   font-size: 17px;
   font-style: italic;
@@ -864,7 +864,6 @@ a {
 }
 
 .about-motto {
-  margin-top: 28px;
   color: #999999;
   font-size: 10px;
   font-style: bold;
