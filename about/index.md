@@ -11,13 +11,12 @@ permalink: /about/
 <h2>Hello, I'm Alicia.</h2>
 
 <div class="about-info">
-<p>Welcome to my little corner of the internet.</p>
+<h2>Welcome to my little corner of the internet.</h2>
 <p class="about-quote">
   A place for everything I discover and don't want to forget.
 </p>
 </div>
 
-<br>
 
 <span style="display: inline-block; width: 15px; height: 3px; background-color: orange; vertical-align: middle; border-radius: 2px;"></span>
 
