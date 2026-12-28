@@ -1475,7 +1475,7 @@ a {
   top: calc(100% + 10px);
   right: auto;
   left: 0;
-  width: 260px;
+  width: 300px;
   padding: 14px 16px;
   background: #fff;
   border: 1px solid #e5e5e5;
@@ -1488,11 +1488,11 @@ a {
 .my-stuff-popup strong {
   display: block;
   margin-bottom: 5px;
-  color: #444;
+  color: #777;
 }
 
 .my-stuff-popup p {
   margin: 0;
-  color: #777;
+  color: #444;
   font-weight: normal;
 }
