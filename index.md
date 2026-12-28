@@ -8,7 +8,9 @@ permalink: /
 
   <div class="home-label">[HELLO, INTERNET]</div>
 
-  <h1 class="home-greeting">Welcome to The Underworld</h1>
+  <div class="home-greeting">
+    <h1>Welcome to The Underworld</h1>
+  </div>
 
   <p class="home-byline">A personal archive by <strong>Alicia</strong></p>
 
