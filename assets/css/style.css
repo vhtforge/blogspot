@@ -886,42 +886,42 @@ a {
 }
 
 
-/* Visitor Map Grid */
 
-/* Visitor Map Grid */
+/* ==============================
+   ABOUT ME - VISITOR GRID
+============================== */
 
 .about-visitor-grid {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-  grid-template-rows: auto auto auto;
+  grid-template-rows: repeat(3, min-content);
+  grid-template-areas:
+    "about visitors"
+    "likes  visitors"
+    "dislikes visitors";
   gap: 15px;
   width: 100%;
+  align-items: stretch;
 }
 
-/* ABOUT */
-.about-visitor-grid > section:nth-of-type(1) {
-  grid-column: 1;
-  grid-row: 1;
+.about-visitor-grid > section:nth-child(1) {
+  grid-area: about;
 }
 
-/* LIKES */
-.about-visitor-grid > section:nth-of-type(2) {
-  grid-column: 1;
-  grid-row: 2;
+.about-visitor-grid > section:nth-child(2) {
+  grid-area: likes;
 }
 
-/* DISLIKES */
-.about-visitor-grid > section:nth-of-type(3) {
-  grid-column: 1;
-  grid-row: 3;
+.about-visitor-grid > section:nth-child(3) {
+  grid-area: dislikes;
 }
 
-/* VISITORS */
-.about-visitor-grid > section.visitor-map {
-  grid-column: 2;
-  grid-row: 1 / span 3;
+.about-visitor-grid > .visitor-map {
+  grid-area: visitors;
   min-width: 0;
 }
+
+
 
 /* ==============================
    Category pages
