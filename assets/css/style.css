@@ -901,7 +901,7 @@ a {
 }
 
 .about-section-row {
-  grid-row: span 3; 
+  grid-row: 1 / 4; 
 }
 
 
