@@ -14,7 +14,7 @@ permalink: /
 
   <div class="home-welcome">
 
-    <h2>Collect. Document. Preserve.</h2>
+    <h2>Collect • Document • Preserve.</h2>
 
     <p class="home-description">
       A place for notes, discoveries, experiments and everything worth keeping.
