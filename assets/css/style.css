@@ -38,6 +38,17 @@ body {
   justify-content: space-between;
 }
 
+.header-user-link {
+  color: inherit;
+  text-decoration: none;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.header-user-link:hover {
+  color: #E58A3A;
+}
+
 .brand {
   display: flex;
   align-items: center;
