@@ -1473,7 +1473,8 @@ a {
 .my-stuff-popup {
   position: absolute;
   top: calc(100% + 10px);
-  right: 0;
+  right: auto;
+  left: 0;
   width: 260px;
   padding: 14px 16px;
   background: #fff;
