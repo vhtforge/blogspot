@@ -867,19 +867,11 @@ a {
 /* About Me - Reading Width */
 
 .about-content {
-  max-width: 620px;
-  margin-left: 25px;
-  margin-right: auto;
+  max-width: none;
+  margin: 0;
   padding: 10px 0;
 }
 
-@media (max-width: 700px) {
-  .about-content {
-    max-width: 100%;
-    margin-left: 0;
-    margin-right: 0;
-  }
-}
 
 
 
