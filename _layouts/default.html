@@ -158,6 +158,18 @@ function playSoftPop() {
   oscillator.onended = () => audio.close();
 }
 </script>
+
+
+
+<script>
+  document.addEventListener('click', function(event) {
+    const notifications = document.querySelector('.notifications');
+    if (notifications && !notifications.contains(event.target)) {
+      notifications.removeAttribute('open');
+    }
+  });
+</script>
+  
   
 </body>
 </html>
