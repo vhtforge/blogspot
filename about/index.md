@@ -31,8 +31,7 @@ permalink: /about/
 </p>
 
 <p>
-  Some notes are practical, some are experimental, and others are
-  simply things I don't want to forget.
+  Some notes are practical, others are experimental, and the rest are just random thoughts.
 </p>
 
 <p>Think of it as my own little knowledge repository.</p>
