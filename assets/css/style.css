@@ -611,15 +611,6 @@ a {
   background: #FFFCF8;
 }
 
-.about-info {
-  padding: 20px 22px;
-  margin-bottom: 18px;
-  border: 1px solid #F0E5D9;
-  border-left: 3px solid #F9A23B;
-  border-radius: 5px;
-  background: #FFFCF8;
-}
-
 .settings-section-title {
   display: flex;
   align-items: center;
@@ -659,18 +650,7 @@ a {
   font-size: 11px;
 }
 
-.about-info p {
-  margin: 0;
-  color: #666666;
-  font-size: 12px;
-}
 
-.about-info small {
-  display: block;
-  margin-top: 8px;
-  color: #AAAAAA;
-  font-size: 11px;
-}
 
 
 .settings-grid {
@@ -846,6 +826,28 @@ a {
 /* ==============================
    ABOUT ME
 ============================== */
+
+.about-info {
+  padding: 20px 22px;
+  margin-bottom: 18px;
+  border: 1px solid #F0E5D9;
+  border-left: 3px solid #F9A23B;
+  border-radius: 5px;
+  background: #FFFCF8;
+}
+
+.about-info p {
+  margin: 0;
+  color: #777;
+  font-size: 13px;
+}
+
+.about-info small {
+  display: block;
+  margin-top: 8px;
+  color: #AAAAAA;
+  font-size: 11px;
+}
 
 .about-quote {
   margin: 25px 0;
