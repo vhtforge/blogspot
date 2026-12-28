@@ -60,13 +60,15 @@ permalink: /settings/
       <h2>▤ Content Structure</h2>
       <dl>
         <dt>Categories</dt>
-        <dd>DEV · STACK · SECURITY · KB · TROUBLESHOOTING · BDR · VAULT</dd>
+        <dd>Categories are dynamically retrieved from the category field in each post's Front Matter. Posts are organized in category folders at the repository root.</dd>
         <dt>Tags</dt>
         <dd>Manually assigned to each publication</dd>
         <dt>Archives</dt>
         <dd>Organized by publication date</dd>
         <dt>Comments</dt>
         <dd>Via GitHub Discussions: The Coven Lounge</dd>
+        <dt>Modification Guidelines</dt>
+        <dd>Before making any changes to the site, consult: [Code Reference](https://vhtforge.github.io/blogspot/kb/post-elements-code-reference/)</dd>
       </dl>
     </section>
 
