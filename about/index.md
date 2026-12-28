@@ -37,7 +37,7 @@ permalink: /about/
 <hr>
 
 <p class="about-motto">
-  Collect. Document. Preserve.
+ <span id="year"> | VHTForge®
 </p>
 
 </div>
