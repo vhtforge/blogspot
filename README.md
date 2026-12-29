@@ -103,7 +103,6 @@ Before creating, modifying, or maintaining the website, consult the following do
 
 These references document the established post structure, formatting conventions, supported elements, implementation examples, and visitor counter configuration.
 
-Existing project conventions and architectural decisions should be preserved unless explicitly revised.
 
 ---
 *VHTForge*
