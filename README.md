@@ -1,6 +1,4 @@
-# The Underworld
-
-**Collect. Document. Preserve.**
+# The Underworld Blog
 
 A personal technical archive built with Jekyll and hosted on GitHub Pages.
 
