@@ -103,6 +103,4 @@ This reference documents the established post structure, formatting conventions,
 Existing project conventions and architectural decisions should be preserved unless explicitly revised.
 
 ---
-
-**The Underworld**  
 *VHTForge*
