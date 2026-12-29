@@ -94,13 +94,14 @@ The website is hosted through GitHub Pages.
 
 The repository uses GitHub Actions to build and deploy the Jekyll website. Changes pushed to the configured publishing branch trigger the deployment workflow.
 
-## Documentation Reference
+## Documentation References
 
-Before creating or modifying posts, consult:
-- [Code Reference](https://vhtforge.github.io/blogspot/kb/post-elements-code-reference/).
-- [Cloudflare Visitor Counter](https://vhtforge.github.io/blogspot/kb/cloudflare-visitor-counter/)
+Before creating, modifying, or maintaining the website, consult the following documentation:
 
-This reference documents the established post structure, formatting conventions, supported elements, and implementation examples.
+- [KB: Code Reference](https://vhtforge.github.io/blogspot/kb/post-elements-code-reference/).
+- [KB: Cloudflare Visitor Counter](https://vhtforge.github.io/blogspot/kb/cloudflare-visitor-counter/).
+
+These references document the established post structure, formatting conventions, supported elements, implementation examples, and visitor counter configuration.
 
 Existing project conventions and architectural decisions should be preserved unless explicitly revised.
 
