@@ -96,7 +96,9 @@ The repository uses GitHub Actions to build and deploy the Jekyll website. Chang
 
 ## Documentation Reference
 
-Before creating or modifying posts, consult the [Code Reference](https://vhtforge.github.io/blogspot/kb/post-elements-code-reference/).
+Before creating or modifying posts, consult:
+- [Code Reference](https://vhtforge.github.io/blogspot/kb/post-elements-code-reference/).
+- [Cloudflare Visitor Counter](https://vhtforge.github.io/blogspot/kb/cloudflare-visitor-counter/)
 
 This reference documents the established post structure, formatting conventions, supported elements, and implementation examples.
 
